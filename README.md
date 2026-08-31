@@ -138,12 +138,12 @@ AI applications I'm exploring:
 📈 Progress
 Area	                            Status
 ~ Networking Fundamentals	       🟡 Learning
-~ CCNA	                           🟡 Learning
-~ Cisco IOS	                       🟡 Learning
-~ Linux	                           🟡 Learning
+~ CCNA	                         🟡 Learning
+~ Cisco IOS	                     🟡 Learning
+~ Linux	                         🟡 Learning
 ~ Python	                       🟡 Learning
-~ Wireshark	                       🟡 Learning
+~ Wireshark	                     🟡 Learning
 ~ Automation	                   ⚪ Not Started
-~ Cloud	                           ⚪ Not Started
-~ Security	                       ⚪ Not Started
+~ Cloud	                         ⚪ Not Started
+~ Security	                     ⚪ Not Started
 ~ AI	                           🟡 Learning
