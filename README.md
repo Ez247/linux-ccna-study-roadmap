@@ -100,7 +100,7 @@ Linux skills being developed:
 ~ DNS
 ~ Network Troubleshooting
 
-🐍 Python
+🐍 Python 
 
 Python skills being developed:
 
