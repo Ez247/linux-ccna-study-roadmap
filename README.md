@@ -1,149 +1,36 @@
-# Network-Engineering-Knowledge-Base
-My journey from networking beginner to a "modern network engineer. This covers the CCNA, Linux, Python, automation, cloud, security, and AI. 
-🎯 Goal
+# Linux and CCNA Study Roadmap
 
-Build professional-level skills in:
+I’m building practical Linux systems administration and networking skills while preparing for the Cisco CCNA. My goal is to be ready for entry-level Linux administration and infrastructure support work and to build a portfolio that shows how I configure, verify, and troubleshoot systems.
 
-~ Network Engineering
-~ Cisco Networking
-~ CNA / CCNP-level knowledge
-~ Linux
-~ Python
-~ Network Automation
-~ Cybersecurity
-~ Cloud Networking
-~ AI for Network Engineering
-~ Network Monitoring & Observability
-~ NetDevOps
+My study plan runs from **December 5, 2026 through February 28, 2027**, with a **30-hour baseline across six study days** in each full week. I use Ubuntu 24.04 ARM64 in UTM on my Apple Silicon MacBook with 8 GB of RAM, and a Cisco lab simulator for networking exercises. February 28 is my CCNA exam target.
 
-📚 Learning Roadmap
+[Open the study calendar](12-study-roadmap/) · [Start with Week 1](12-study-roadmap/week-01_2026-12-05_to_2026-12-11/)
 
-Phase 1 — Foundation + CCNA:
+## Study milestones
 
-~ Networking Fundamentals
-~ IPv4 & IPv6
-~ Subnetting
-~ Ethernet & Switching
-~ VLANs
-~ Trunking
-~ STP
-~ EtherChannel
-~ Routing
-~ OSPF
-~ DHCP
-~ DNS
-~ NAT
-~ ACLs
-~ Network Security
-~ Cisco IOS
+| Weeks | Focus | What I’ll aim to demonstrate |
+| --- | --- | --- |
+| 1–4 | Linux terminal, permissions, services, and storage alongside IPv4, subnetting, and switching | Diagnose a service issue from logs, restore files from an archive, and verify VLANs and trunks. |
+| 5–8 | Linux networking and SSH, static routes, OSPF, IP services, ACLs, Python, and Ansible | Troubleshoot a connectivity issue end to end, summarize lab output with Python, and verify that an Ansible playbook can run twice without unnecessary changes. |
+| 9–11 | Wireless, REST APIs, monitoring, and an integrated Linux and Cisco lab | Build a routed network with VLANs, OSPF, DHCP, NAT, and ACLs. Collect evidence with scripts and Ansible. |
+| 12–13 | Timed practice, weak-area review, and final CCNA preparation | Review missed questions by exam domain, repeat weak labs from memory, and record exam readiness. |
 
-Phase 2 — Network Engineering:
+## Knowledge base I’m building
 
-~ Advanced Routing
-~ OSPF
-~ BGP
-~ WAN
-~ VPN
-~ Network Architecture
-~ High Availability
+| Area | What I’ll document |
+| --- | --- |
+| Linux administration | Commands I can explain and repeat, including file permissions, users and groups, services, logs, storage, backups, SSH, and network diagnostics. |
+| Cisco networking | Addressing plans, topology diagrams, configuration examples, and verification output for subnetting, switching, routing, IP services, ACLs, and wireless. |
+| Python and Bash | Small scripts for subnet calculations, backups, log summaries, and inventory reporting, with usage examples and sample output. |
+| Ansible and automation | Inventories, playbooks, and verification steps for repeatable configuration and lab data collection. |
+| AI-assisted troubleshooting | Examples of using AI to interpret sanitized lab output, with each hypothesis checked against commands, documentation, or observed behavior. |
 
-Phase 3 — Modern Infrastructure:
+Each dated folder has a daily checklist and a study log. I’ll capture the task, the commands or configuration I used, the expected and observed results, any weak areas, and my next step. When I solve a problem worth revisiting, I’ll write down the symptoms, the cause, the fix, and how I verified it.
 
-~ Linux
-~ Python
-~ Network Automation
-~ APIs
-~ Ansible
-~ Terraform
-~ Git
-~ Cloud Networking
-~ AWS
+## Portfolio projects I plan to build
 
-Phase 4 — Advanced Engineering:
+- **Linux service recovery and backup lab.** Diagnose a failed service, restore data from an archive, and record the verification steps.
+- **Cisco network capstone.** Document the topology, addressing plan, configurations, and connectivity checks for a small routed network.
+- **Infrastructure inventory and reporting.** Use Ansible to collect Linux lab facts and Python to turn the results into a readable report.
 
-~ Network Security
-~ Network Monitoring
-~ Telemetry
-~ Data Center Networking
-~ Wireless
-~ AI/ML
-~ Network Analytics
-~ NetDevOps
-
-🧪 Projects:
-
-Projects will be added as I progress through the program.
-
-~ IPv4 Subnet Calculator
-~ Network Reachability Scanner
-~ Cisco Information Collector
-~ Network Inventory System
-~ Automated Configuration Backup
-~ Linux Network Monitoring Tool
-~ Enterprise Network Lab
-~ Network Monitoring Dashboard
-~ Cloud Network Architecture
-~ AI-Assisted Network Analysis
-
-🐧 Linux
-
-Linux skills being developed:
-
-~ Linux CLI
-~ Bash
-~ SSH
-~ Linux Networking
-~ Processes
-~ Services
-~ Logs
-~ tcpdump
-~ DNS
-~ Network Troubleshooting
-
-🐍 Python 
-
-Python skills being developed:
-
-~ Python fundamentals
-~ File handling
-~ JSON / CSV
-~ Networking
-~ APIs
-~ SSH
-~ Netmiko
-~ Automation
-~ Network monitoring
-~ Data analysis
-~ AI/ML integration
-
-🤖 AI
-
-AI applications I'm exploring:
-
-~ AI-assisted troubleshooting
-~ Configuration analysis
-~ Log analysis
-~ Network documentation
-~ Automation assistance
-~ Network anomaly detection
-~ AI-powered network tools
-
-🏆 Certifications Goals
-
-~ Cisco CCNA
-~ Cisco CCNP
-~ AWS certification
-~ Additional certifications as appropriate
-
-📈 Progress
-Area	                            Status
-~ Networking Fundamentals	       🟡 Learning
-~ CCNA	                         🟡 Learning
-~ Cisco IOS	                     🟡 Learning
-~ Linux	                         🟡 Learning
-~ Python	                       🟡 Learning
-~ Wireshark	                     🟡 Learning
-~ Automation	                   ⚪ Not Started
-~ Cloud	                         ⚪ Not Started
-~ Security	                     ⚪ Not Started
-~ AI	                           🟡 Learning
+After the CCNA study period, I plan to deepen my knowledge of advanced routing and CCNP topics, network monitoring, cloud networking, security, and infrastructure automation.
