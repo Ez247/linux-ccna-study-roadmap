@@ -2,9 +2,11 @@
 
 I’m building practical Linux systems administration and networking skills while preparing for the Cisco CCNA. My goal is to be ready for entry-level Linux administration and infrastructure support work and to build a portfolio that shows how I configure, verify, and troubleshoot systems.
 
-My study plan runs from **December 5, 2026 through February 28, 2027**, with a **30-hour baseline across six study days** in each full week. I use Ubuntu 26.04 ARM64 in UTM on my Apple Silicon MacBook with 8 GB of RAM, and a Cisco lab simulator for networking exercises. February 28 is my CCNA exam target.
+My study plan runs from **December 5, 2026 through February 28, 2027**, with a **31½-hour baseline across six study days** in each full week. I use Ubuntu 26.04 LTS ARM64 in UTM on my Apple Silicon MacBook with 8 GB of RAM, and a Cisco lab simulator for networking exercises. February 28 is my target for CCNA 200-301 v2.0.
 
 [Open the study calendar](12-study-roadmap/) · [Start with Week 1](12-study-roadmap/week-01_2026-12-05_to_2026-12-11/)
+
+[Daily assignments and free resources](12-study-roadmap/daily-study-links.md) · [Interactive Study Desk](https://ez247.github.io/linux-ccna-study-roadmap/)
 
 ## Installation technician preparation · December 5–11
 
