@@ -6,6 +6,10 @@ My study plan runs from **December 5, 2026 through February 28, 2027**, with a *
 
 [Open the study calendar](12-study-roadmap/) · [Start with Week 1](12-study-roadmap/week-01_2026-12-05_to_2026-12-11/)
 
+## Installation technician preparation · December 5–11
+
+Week 1 includes 33 hours across six study days, plus optional Friday interview review. Focus: structured copper and fiber cabling, network racks and equipment, Ethernet/IP/PoE, installation safety, troubleshooting and closeout documentation. Deliverables include a rack diagram, cable inventory, Python script and mock service ticket. The February 28 CCNA target remains unchanged.
+
 ## Study milestones
 
 | Weeks | Focus | What I’ll aim to demonstrate |
