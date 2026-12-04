@@ -13,7 +13,12 @@ const resources = [
 ["Ansible","Ansible getting started","Inventory, modules and your first playbook.","https://docs.ansible.com/ansible/latest/getting_started/index.html"],
 ["Installation technician","Fiber Optic Association reference guide","Fiber types, connectors, installation and testing concepts.","https://www.thefoa.org/tech/ref/contents.html"],
 ["Installation technician","Fluke Networks cable testing resources","Copper wire-map and structured cabling test concepts.","https://www.flukenetworks.com/knowledge-base"],
-["Installation technician","Cisco Packet Tracer","Practice Ethernet, device roles and basic network troubleshooting.","https://www.netacad.com/cisco-packet-tracer"]
+["Installation technician","Cisco Packet Tracer","Practice Ethernet, device roles and basic network troubleshooting.","https://www.netacad.com/cisco-packet-tracer"],
+["Linux","Linux manual pages","Look up command syntax, permissions, processes, and services.","https://man7.org/linux/man-pages/"],
+["Linux","GNU Bash manual","Shell syntax, piping, scripts, and loops.","https://www.gnu.org/software/bash/manual/"],
+["Linux","GNU tar manual","Create, list, and restore archives.","https://www.gnu.org/software/tar/manual/"],
+["Linux","Nginx documentation","Understand server configuration and verify your lab service.","https://nginx.org/en/docs/"],
+["Linux","Ubuntu Server security","Use Ubuntu documentation for permissions, updates and hardening.","https://documentation.ubuntu.com/server/how-to/security/"]
 ];
 const weeks = [
 ["Terminal & network foundations","Capture your VM baseline and prove connectivity in a two-host simulation.",
@@ -103,3 +108,40 @@ const quizzes = [
 ["Where should you validate a proposed Nginx config before reload?",["nginx -t","ps aux","free -h"],0,"The syntax check can catch invalid configuration before reload."],
 ["What is a sign of an idempotent Ansible lab playbook after convergence?",["Every task changes on each run","A successful repeat reports zero changes","The inventory disappears"],1,"A repeat should leave already-correct managed state unchanged."]]]
 ];
+
+
+// Keep the same resource assignments in the schedule and its downloadable plans.
+function studyLinks(task) {
+  const text = task.text.toLowerCase();
+  let ids;
+  switch (task.track) {
+    case "Linux":
+      ids = [/archive|backup|restore|checksum/.test(text) ? 17 :
+        /nginx|web service|web content/.test(text) ? 18 :
+        /ufw|firewall|hardening|ssh key/.test(text) ? 19 :
+        /bash|shell|redirect|pipe/.test(text) ? 16 :
+        /permissions|directory|file|pwd|terminal/.test(text) ? 1 : 0,
+        /systemctl|journalctl|process|man page/.test(text) ? 15 : 2];
+      break;
+    case "CCNA":
+      ids = /appointment|exam logistics|exam or final|exam slot/.test(text) ? [3,6] :
+        /mock|quiz|practice|blueprint|diagnostic/.test(text) ? [3,5] : [4,5];
+      break;
+    case "Python":
+      ids = /greeting|variables|loop|list/.test(text) ? [7,16] : [8,7];
+      break;
+    case "AI & automation":
+      ids = /git|commit|repo/.test(text) ? [10] : [9];
+      break;
+    case "Ansible":
+      ids = [11];
+      break;
+    case "Installation technician":
+      ids = /fiber|optical/.test(text) ? [12] :
+        /rack|dhcp|poe|link issue/.test(text) ? [14,13] : [13,12];
+      break;
+    default:
+      ids = [];
+  }
+  return ids.map(id => resources[id]);
+}
